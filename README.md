@@ -51,16 +51,19 @@ Nano-CIM/
 
 ### Run C++17 Simulation
 
-bash
-g++ -O3 -std=c++17 nano_cim.cpp -o nano_cim
-./nano_cim
-pip install -r requirements.txt
-streamlit run app.py
+    g++ -O3 -std=c++17 nano_cim.cpp -o nano_cim
+    ./nano_cim
 
-Related Work
-Edge-WaferNet: N. Faisal, Edge-WaferNet: Ultra-Lightweight Depthwise-Separable CNN with Grad-CAM Explainability for Sub-Millisecond Semiconductor Wafer Defect Inspection, Zenodo, DOI: 10.5281/zenodo.24754716, 2026.
+### Launch Streamlit Dashboard
 
-Author
-Nayyab Faisal — Independent Researcher, Wah Cantt, Pakistan
+    pip install -r requirements.txt
+    streamlit run app.py
 
-GitHub: https://github.com/Nayyab-018/Nano-CIM
+## Related Work
+
+- **Edge-WaferNet:** N. Faisal, *Edge-WaferNet: Ultra-Lightweight Depthwise-Separable CNN with Grad-CAM Explainability for Sub-Millisecond Semiconductor Wafer Defect Inspection*, Zenodo, DOI: `10.5281/zenodo.24754716`, 2026.
+
+## Author
+
+**Nayyab Faisal** — Independent Researcher, Wah Cantt, Pakistan  
+GitHub: [https://github.com/Nayyab-018/Nano-CIM](https://github.com/Nayyab-018/Nano-CIM)
