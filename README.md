@@ -46,3 +46,20 @@ Nano-CIM/
 ├── class_vulnerability.csv                             # Per-class stress evaluation results
 ├── fig1_pim_drift_adc.png                              # Drift & ADC precision/efficiency figure
 └── fig2_class_vulnerability.png                        # Per-class accuracy under stress figure
+
+## Quickstart
+
+### Run C++17 Simulation
+
+```bash
+g++ -O3 -std=c++17 nano_cim.cpp -o nano_cim
+./nano_cim
+pip install -r requirements.txt
+streamlit run app.py
+Related Work
+Edge-WaferNet: N. Faisal, Edge-WaferNet: Ultra-Lightweight Depthwise-Separable CNN with Grad-CAM Explainability for Sub-Millisecond Semiconductor Wafer Defect Inspection, Zenodo, DOI: 10.5281/zenodo.24754716, 2026.
+
+Author
+Nayyab Faisal — Independent Researcher, Wah Cantt, Pakistan
+
+GitHub: https://github.com/Nayyab-018/Nano-CIM
